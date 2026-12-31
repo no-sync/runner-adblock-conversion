@@ -2,11 +2,11 @@
 # Description: clash adblock rules
 # LICENSE1: GPL-3.0
 # LICENSE2: CC-BY-NC-SA 4.0
-# Generated Time: 2026-12-31 11:47:27
-# Total Rules: 225007
+# Generated Time: 2026-12-31 19:18:07
+# Total Rules: 224965
 # DOMAIN : 0
-# DOMAIN-SUFFIX : 225007
-# Whitelist : 19
+# DOMAIN-SUFFIX : 224965
+# Whitelist : 1334
 
 payload:
 
@@ -218,7 +218,6 @@ payload:
   - DOMAIN-SUFFIX,05f73acfe5.com
   - DOMAIN-SUFFIX,05f953e8ed.com
   - DOMAIN-SUFFIX,05gdfi007-dpm2gawaoxpl.edgeone.dev
-  - DOMAIN-SUFFIX,05kgz.mjt.lu
   - DOMAIN-SUFFIX,05mv.cc
   - DOMAIN-SUFFIX,06021.com
   - DOMAIN-SUFFIX,060444.com
@@ -4854,7 +4853,6 @@ payload:
   - DOMAIN-SUFFIX,82o9v830.com
   - DOMAIN-SUFFIX,82sz.com
   - DOMAIN-SUFFIX,82vn.com
-  - DOMAIN-SUFFIX,82ztx2c8.r.us-east-1.awstrack.me
   - DOMAIN-SUFFIX,831fa.v.fwmrm.net
   - DOMAIN-SUFFIX,832covidtest.com
   - DOMAIN-SUFFIX,833-live-cntv.com
@@ -5153,7 +5151,6 @@ payload:
   - DOMAIN-SUFFIX,8fjklyd4os.com
   - DOMAIN-SUFFIX,8gptk28oag.com
   - DOMAIN-SUFFIX,8h6whvlpnz.com
-  - DOMAIN-SUFFIX,8hdd5gly.r.us-east-1.awstrack.me
   - DOMAIN-SUFFIX,8hvq8jskh.com
   - DOMAIN-SUFFIX,8hx7k0211.com
   - DOMAIN-SUFFIX,8icep0mqi.com
@@ -10192,7 +10189,6 @@ payload:
   - DOMAIN-SUFFIX,ads.casinocontroller.com
   - DOMAIN-SUFFIX,ads.cbc.ca
   - DOMAIN-SUFFIX,ads.cc
-  - DOMAIN-SUFFIX,ads.cc-dt.com
   - DOMAIN-SUFFIX,ads.cdn.951dns.com
   - DOMAIN-SUFFIX,ads.cdn.asset.aparat.com
   - DOMAIN-SUFFIX,ads.cdn.ayvasoftware.io
@@ -12920,7 +12916,6 @@ payload:
   - DOMAIN-SUFFIX,affiliatemastery.net
   - DOMAIN-SUFFIX,affiliatemembership.com
   - DOMAIN-SUFFIX,affiliateone.jp
-  - DOMAIN-SUFFIX,affiliatepluginintegration.cj.com
   - DOMAIN-SUFFIX,affiliateport.eu
   - DOMAIN-SUFFIX,affiliatepro.it
   - DOMAIN-SUFFIX,affiliateprogramma.eu
@@ -14683,7 +14678,6 @@ payload:
   - DOMAIN-SUFFIX,alb-transporte.de
   - DOMAIN-SUFFIX,alb-vlyby-tracking-prebid-720843281.eu-central-1.elb.amazonaws.com
   - DOMAIN-SUFFIX,alb-whatsapp.com
-  - DOMAIN-SUFFIX,alb.reddit.com
   - DOMAIN-SUFFIX,alb52x8373.com
   - DOMAIN-SUFFIX,alba-office.site
   - DOMAIN-SUFFIX,albacontainersgmbh.de
@@ -19165,7 +19159,6 @@ payload:
   - DOMAIN-SUFFIX,analytics.clianything.cc
   - DOMAIN-SUFFIX,analytics.click-or-die.ru
   - DOMAIN-SUFFIX,analytics.click2apply.net
-  - DOMAIN-SUFFIX,analytics.clickdimensions.com
   - DOMAIN-SUFFIX,analytics.clictoutdev.com
   - DOMAIN-SUFFIX,analytics.clientify.net
   - DOMAIN-SUFFIX,analytics.climeworks.com
@@ -37510,7 +37503,6 @@ payload:
   - DOMAIN-SUFFIX,bmg8t99nhf.com
   - DOMAIN-SUFFIX,bmgebaeudereinigung.de
   - DOMAIN-SUFFIX,bmgpolicyinitiative.com
-  - DOMAIN-SUFFIX,bmh61v41.r.us-east-1.awstrack.me
   - DOMAIN-SUFFIX,bmieoahe.click
   - DOMAIN-SUFFIX,bmiexpress.co.uk
   - DOMAIN-SUFFIX,bmilhgcbajqgj.online
@@ -46542,7 +46534,6 @@ payload:
   - DOMAIN-SUFFIX,cdn-d.amazon-adsystem.com
   - DOMAIN-SUFFIX,cdn-dataroid.akbank.com.tr
   - DOMAIN-SUFFIX,cdn-elogia-net.affex.org
-  - DOMAIN-SUFFIX,cdn-eu.clickdimensions.com
   - DOMAIN-SUFFIX,cdn-eu.cookietractor.com
   - DOMAIN-SUFFIX,cdn-eu.usefathom.com
   - DOMAIN-SUFFIX,cdn-exchange.toastoven.net
@@ -46630,7 +46621,6 @@ payload:
   - DOMAIN-SUFFIX,cdn.che.moe
   - DOMAIN-SUFFIX,cdn.chinaliftoff-creatives.io
   - DOMAIN-SUFFIX,cdn.choicely.com
-  - DOMAIN-SUFFIX,cdn.clicktale.net
   - DOMAIN-SUFFIX,cdn.cohesionapps.com
   - DOMAIN-SUFFIX,cdn.connectif.cloud
   - DOMAIN-SUFFIX,cdn.consentmanager.mgr.consensu.org
@@ -53900,7 +53890,6 @@ payload:
   - DOMAIN-SUFFIX,contextrewindfreed.com
   - DOMAIN-SUFFIX,contextrtb.com
   - DOMAIN-SUFFIX,contextualadv.com
-  - DOMAIN-SUFFIX,contextweb.com
   - DOMAIN-SUFFIX,conti.digital
   - DOMAIN-SUFFIX,contiamo.com
   - DOMAIN-SUFFIX,contineljs.com
@@ -56263,7 +56252,6 @@ payload:
   - DOMAIN-SUFFIX,creative.nangilive.com
   - DOMAIN-SUFFIX,creative.nudelive.store
   - DOMAIN-SUFFIX,creative.ohmycams.com
-  - DOMAIN-SUFFIX,creative.prf.hn
   - DOMAIN-SUFFIX,creative.shemale.show
   - DOMAIN-SUFFIX,creative.stripcam.xxx
   - DOMAIN-SUFFIX,creative.stripchat.com
@@ -57472,7 +57460,6 @@ payload:
   - DOMAIN-SUFFIX,csvwyeccedtbf.online
   - DOMAIN-SUFFIX,cswilliamsburg.com
   - DOMAIN-SUFFIX,cswucjjocezjm.online
-  - DOMAIN-SUFFIX,csx8pvmm.r.us-east-1.awstrack.me
   - DOMAIN-SUFFIX,csxdycx.com
   - DOMAIN-SUFFIX,csxpzlz.com
   - DOMAIN-SUFFIX,csygxdym.com
@@ -72856,7 +72843,6 @@ payload:
   - DOMAIN-SUFFIX,engine-data.services.api.unity.com
   - DOMAIN-SUFFIX,engine-data.unity3d.com
   - DOMAIN-SUFFIX,engine-sogou.com
-  - DOMAIN-SUFFIX,engine.adzerk.net
   - DOMAIN-SUFFIX,engine.camconnections.live
   - DOMAIN-SUFFIX,engine.findaphd.com
   - DOMAIN-SUFFIX,engine.forbiddenhunter.com
@@ -84766,7 +84752,6 @@ payload:
   - DOMAIN-SUFFIX,g0-g3t-msg.net
   - DOMAIN-SUFFIX,g00.msn.com
   - DOMAIN-SUFFIX,g02.click
-  - DOMAIN-SUFFIX,g06elnh.r.us-east-2.awstrack.me
   - DOMAIN-SUFFIX,g086w2.fovupurilife.info
   - DOMAIN-SUFFIX,g0rm0n.televisiongifts.com
   - DOMAIN-SUFFIX,g1.v.fwmrm.net
@@ -87990,7 +87975,6 @@ payload:
   - DOMAIN-SUFFIX,gkdtxwsvqnjxt.site
   - DOMAIN-SUFFIX,gke.econodata.com.br
   - DOMAIN-SUFFIX,gkexams.com
-  - DOMAIN-SUFFIX,gkfwpwr8.r.us-west-2.awstrack.me
   - DOMAIN-SUFFIX,gkfxprime-asia.com
   - DOMAIN-SUFFIX,gkfxprime-cn.com
   - DOMAIN-SUFFIX,gkfxprime.com
@@ -97835,7 +97819,6 @@ payload:
   - DOMAIN-SUFFIX,hsrvu.com
   - DOMAIN-SUFFIX,hss-analytics.telekom.de
   - DOMAIN-SUFFIX,hssxzydhpzhzg.space
-  - DOMAIN-SUFFIX,hst.tradedoubler.com
   - DOMAIN-SUFFIX,hstats.hepsiburada.com
   - DOMAIN-SUFFIX,hstatstest.hepsiburada.com
   - DOMAIN-SUFFIX,hstjorven-live.com
@@ -100527,7 +100510,6 @@ payload:
   - DOMAIN-SUFFIX,img.qoo-img.com
   - DOMAIN-SUFFIX,img.side.mythiell.com
   - DOMAIN-SUFFIX,img.ssl.msdk.qq.com
-  - DOMAIN-SUFFIX,img.tradedoubler.com
   - DOMAIN-SUFFIX,img.upsales.com
   - DOMAIN-SUFFIX,img04.en25.com
   - DOMAIN-SUFFIX,img06.en25.com
@@ -100862,7 +100844,6 @@ payload:
   - DOMAIN-SUFFIX,imp.laget.se
   - DOMAIN-SUFFIX,imp.mgronline.com
   - DOMAIN-SUFFIX,imp.pixiv.net
-  - DOMAIN-SUFFIX,imp.tradedoubler.com
   - DOMAIN-SUFFIX,imp2aff.com
   - DOMAIN-SUFFIX,imp3download.com
   - DOMAIN-SUFFIX,impacket.net
@@ -100895,7 +100876,6 @@ payload:
   - DOMAIN-SUFFIX,impatiencedefacemanicure.com
   - DOMAIN-SUFFIX,impatientbowpersecution.com
   - DOMAIN-SUFFIX,impchkdsp.com
-  - DOMAIN-SUFFIX,impde.tradedoubler.com
   - DOMAIN-SUFFIX,impdsp.meituan.com
   - DOMAIN-SUFFIX,impecbondm.casa
   - DOMAIN-SUFFIX,impeccableauction.com
@@ -100922,19 +100902,15 @@ payload:
   - DOMAIN-SUFFIX,imperiovectorgpt.com
   - DOMAIN-SUFFIX,impersrefusesluluai.qpon
   - DOMAIN-SUFFIX,impertrasf.click
-  - DOMAIN-SUFFIX,impes.tradedoubler.com
   - DOMAIN-SUFFIX,impetu-gainrevo.sbs
   - DOMAIN-SUFFIX,impetu-valtrix-software.com
   - DOMAIN-SUFFIX,impetugainrevotrade.com
   - DOMAIN-SUFFIX,impetugainvero.com
   - DOMAIN-SUFFIX,impetugainvero.net
   - DOMAIN-SUFFIX,impetussoja.qpon
-  - DOMAIN-SUFFIX,impfr.tradedoubler.com
-  - DOMAIN-SUFFIX,impgb.tradedoubler.com
   - DOMAIN-SUFFIX,impisdem.click
   - DOMAIN-SUFFIX,impishbeastspreserve.com
   - DOMAIN-SUFFIX,impishglove.com
-  - DOMAIN-SUFFIX,impit.tradedoubler.com
   - DOMAIN-SUFFIX,impiucompo.casa
   - DOMAIN-SUFFIX,implantexpertsindia.com
   - DOMAIN-SUFFIX,implantlongesttrey.com
@@ -100949,7 +100925,6 @@ payload:
   - DOMAIN-SUFFIX,implix.com
   - DOMAIN-SUFFIX,imploretools.com
   - DOMAIN-SUFFIX,implyrubrail.rest
-  - DOMAIN-SUFFIX,impnl.tradedoubler.com
   - DOMAIN-SUFFIX,impoerecap.casa
   - DOMAIN-SUFFIX,impoletag.rest
   - DOMAIN-SUFFIX,imponescoagel.qpon
@@ -100978,7 +100953,6 @@ payload:
   - DOMAIN-SUFFIX,impossibleexpansion.com
   - DOMAIN-SUFFIX,impots-info.fr
   - DOMAIN-SUFFIX,impots.dev
-  - DOMAIN-SUFFIX,imppl.tradedoubler.com
   - DOMAIN-SUFFIX,impracticalbaseball.com
   - DOMAIN-SUFFIX,impradilet.rest
   - DOMAIN-SUFFIX,imprasavariac.com
@@ -101029,7 +101003,6 @@ payload:
   - DOMAIN-SUFFIX,improving.duckduckgo.com
   - DOMAIN-SUFFIX,improviseleaden.com
   - DOMAIN-SUFFIX,impruneta.de
-  - DOMAIN-SUFFIX,impse.tradedoubler.com
   - DOMAIN-SUFFIX,impseeineclots.com
   - DOMAIN-SUFFIX,imptracking.com
   - DOMAIN-SUFFIX,impubicpuddly.com
@@ -103656,7 +103629,6 @@ payload:
   - DOMAIN-SUFFIX,iprom.net
   - DOMAIN-SUFFIX,ipromcloud.com
   - DOMAIN-SUFFIX,iproyal.com
-  - DOMAIN-SUFFIX,iproyal.sjv.io
   - DOMAIN-SUFFIX,ipru.ru
   - DOMAIN-SUFFIX,ips-go.gleeze.com
   - DOMAIN-SUFFIX,ips-whatsapp.com
@@ -111151,7 +111123,6 @@ payload:
   - DOMAIN-SUFFIX,knxnrqidbmlen.site
   - DOMAIN-SUFFIX,knyizbwtloehg.website
   - DOMAIN-SUFFIX,knyyuoxxglvqb.space
-  - DOMAIN-SUFFIX,knzw56rc.r.eu-north-1.awstrack.me
   - DOMAIN-SUFFIX,knzwaphgw.cc
   - DOMAIN-SUFFIX,knzympordzwua.website
   - DOMAIN-SUFFIX,ko-racingshop.com
@@ -115519,7 +115490,6 @@ payload:
   - DOMAIN-SUFFIX,lg-yetkiliservis.com
   - DOMAIN-SUFFIX,lg.media
   - DOMAIN-SUFFIX,lg777.club
-  - DOMAIN-SUFFIX,lgads.adsmeasurement.com
   - DOMAIN-SUFFIX,lgads.tv
   - DOMAIN-SUFFIX,lgastoruoxxsm.site
   - DOMAIN-SUFFIX,lgasvbumuwifz.online
@@ -131557,7 +131527,6 @@ payload:
   - DOMAIN-SUFFIX,mktg.collect.f5.com.greylabeldelivery.com
   - DOMAIN-SUFFIX,mktg.tags.f5.com.greylabeldelivery.com
   - DOMAIN-SUFFIX,mkto-b0067.com
-  - DOMAIN-SUFFIX,mkto-test.com
   - DOMAIN-SUFFIX,mktoresp.com
   - DOMAIN-SUFFIX,mktp-base.mktplatforms.com
   - DOMAIN-SUFFIX,mkttag.ebay.com
@@ -166685,7 +166654,6 @@ payload:
   - DOMAIN-SUFFIX,roksh.pro
   - DOMAIN-SUFFIX,rokstargame.com
   - DOMAIN-SUFFIX,rokt.com
-  - DOMAIN-SUFFIX,roku.adsmeasurement.com
   - DOMAIN-SUFFIX,rokuseikantei.com
   - DOMAIN-SUFFIX,rokymedia.com
   - DOMAIN-SUFFIX,rolandomarkets.com
@@ -169743,7 +169711,6 @@ payload:
   - DOMAIN-SUFFIX,samsung.attn.tv
   - DOMAIN-SUFFIX,samsung.bimtrackapp.co
   - DOMAIN-SUFFIX,samsungacr.com
-  - DOMAIN-SUFFIX,samsungads.adsmeasurement.com
   - DOMAIN-SUFFIX,samsungads.com
   - DOMAIN-SUFFIX,samsungapp.com
   - DOMAIN-SUFFIX,samsungau.api.useinsider.com
@@ -185438,7 +185405,6 @@ payload:
   - DOMAIN-SUFFIX,static.2mdn.net
   - DOMAIN-SUFFIX,static.accesstrade.vn
   - DOMAIN-SUFFIX,static.ad.libimseti.cz
-  - DOMAIN-SUFFIX,static.adzerk.net
   - DOMAIN-SUFFIX,static.affiliatly.com
   - DOMAIN-SUFFIX,static.agkn.com
   - DOMAIN-SUFFIX,static.aio.media
@@ -192015,7 +191981,6 @@ payload:
   - DOMAIN-SUFFIX,tbidfumqfeucy.site
   - DOMAIN-SUFFIX,tbiwtech.com
   - DOMAIN-SUFFIX,tbjrpv.biz
-  - DOMAIN-SUFFIX,tbl.tradedoubler.com
   - DOMAIN-SUFFIX,tblcontent.com
   - DOMAIN-SUFFIX,tblfnrrzotiko.site
   - DOMAIN-SUFFIX,tbllad.com
@@ -196500,7 +196465,6 @@ payload:
   - DOMAIN-SUFFIX,thzdttylfphpn.site
   - DOMAIN-SUFFIX,thzkhgy16zfo5fkom5g.cfd
   - DOMAIN-SUFFIX,ti-whatsapp.com
-  - DOMAIN-SUFFIX,ti.tradetracker.net
   - DOMAIN-SUFFIX,tiaa-cref.edge.nc0.co
   - DOMAIN-SUFFIX,tiabanking.xyz
   - DOMAIN-SUFFIX,tiacreation.club
@@ -202763,7 +202727,6 @@ payload:
   - DOMAIN-SUFFIX,ts.line-apps.com
   - DOMAIN-SUFFIX,ts.oberauer.com
   - DOMAIN-SUFFIX,ts.orvis.com
-  - DOMAIN-SUFFIX,ts.tradetracker.net
   - DOMAIN-SUFFIX,ts1174.top
   - DOMAIN-SUFFIX,ts1178.top
   - DOMAIN-SUFFIX,ts23.net
@@ -203958,11 +203921,9 @@ payload:
   - DOMAIN-SUFFIX,u082.wapt.com
   - DOMAIN-SUFFIX,u1.img.mobile.sina.cn
   - DOMAIN-SUFFIX,u117289154.ct.eu.sendgrid.net
-  - DOMAIN-SUFFIX,u14963846.ct.sendgrid.net
   - DOMAIN-SUFFIX,u18x5bxrj3rt455fborj.s3.ap-south-1.amazonaws.com
   - DOMAIN-SUFFIX,u1n.top
   - DOMAIN-SUFFIX,u1sdata.webullfintech.com
-  - DOMAIN-SUFFIX,u2309924.ct.sendgrid.net
   - DOMAIN-SUFFIX,u299.libelle-lekker.be
   - DOMAIN-SUFFIX,u2auth-web-telegram.org
   - DOMAIN-SUFFIX,u2bviews.com
@@ -203980,7 +203941,6 @@ payload:
   - DOMAIN-SUFFIX,u44.pnc.com
   - DOMAIN-SUFFIX,u46.pnc.com
   - DOMAIN-SUFFIX,u47.pnc.com
-  - DOMAIN-SUFFIX,u47785894.ct.sendgrid.net
   - DOMAIN-SUFFIX,u4k77pbxl14be7ioitfx2z.cfd
   - DOMAIN-SUFFIX,u51.aabdmn.com
   - DOMAIN-SUFFIX,u52.aabdmn.com
@@ -210150,7 +210110,6 @@ payload:
   - DOMAIN-SUFFIX,vhscanada.ca
   - DOMAIN-SUFFIX,vhsrwd.aip24.pl
   - DOMAIN-SUFFIX,vhsspyqnmxwjz.space
-  - DOMAIN-SUFFIX,vht.tradedoubler.com
   - DOMAIN-SUFFIX,vhy7hexr1f24347zplyi4qmfrf4v6f.cfd
   - DOMAIN-SUFFIX,vhydrblox.site
   - DOMAIN-SUFFIX,vi-mayman.com
@@ -217921,7 +217880,6 @@ payload:
   - DOMAIN-SUFFIX,wrangracim.casa
   - DOMAIN-SUFFIX,wrannyundrawn.com
   - DOMAIN-SUFFIX,wraoizvcvrlle.space
-  - DOMAIN-SUFFIX,wrap.tradedoubler.com
   - DOMAIN-SUFFIX,wrapbooking.xyz
   - DOMAIN-SUFFIX,wrapdelivery.xyz
   - DOMAIN-SUFFIX,wrapn.net
